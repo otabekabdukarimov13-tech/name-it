@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    transition: .5s;
+    font-family: "DM Serif Display", serif;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background: #ffffff;
+}
+
+.nav__bar {
+ background-color: #F1F1F1;
+    display: flex;
+    width: 1190px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inplement__info {
+    max-width: 445px;
+}
+
+.list__link {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    font-weight: 500;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+
+
+.header__info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.title{
+    max-width: 400px;
+    font-size: 72px;
+    font-weight: 900;
+    color: #000000;
+    text-align: left;
+
+}
+
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+
+
+.left{
+  height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+}
+
+.nav__bar img{
+width: 190px;
+padding: 0 25px;
+}
+
+.title{
+    font-size: 45px;
+    line-height: 56px;
+}
+
+.hero-right img{
+    width: 1190px;
+    height: 690px;
+}
+
+.btn-primary{
+    background-color: #00C5DE;
+    border-radius: 50px;
+    width: 301px;
+    height: 30px;
+}
+
+
+.hero-buttons {
+  display: flex;
+  gap: 25px;
+  padding: 0 24px;
+}
+
+.btn-outline {
+ border: 1px solid #00C5DE;
+  background: transparent;
+  color: #00C5DE;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  padding: auto;
+}
+
+.cards-container img{
+     width: 1190px;
+    height: 690px;
+}
+
+.btn-outline:hover {
+  background-color: #00C5DE;
+  color: #fff;
+}
+
+.header-select option{
+    text-align: center;
+    background-color: #000000;
+    gap: 15px;
+}
+
+
+.cta-section {
+    padding: 40px 0;
+}
+
+.cta-container {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.cta-section{
+color: #fff;
+font-weight: bold;
+}
+
+.main-cta .cta-container {
+    background-color: #0d1a38; /* Qora fon */
+    color: white;
+    justify-content: space-between;
+}
+
+.bottom-cta .cta-container {
+    background-color: white; /* Oq fon */
+    border: 2px solid #007bff; /* Ko'k ramka */
+    margin-top: 40px;
+    background-color: #0d1a38;
+}
+
+
+.cta-content {
+    flex: 1;
+}
+
+.cta-content h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.cta-form {
+    display: flex;
+    gap: 10px;
+}
+
+.cta-form img{
+    width: 2px;
+}
+
+.cta-section img{
+    width: 300px;
+    padding: auto;
+}
+
+.cta-form input[type="tel"] {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    flex: 1;
+    background-color: #150d38;
+}
+
+.cta-form input[type="telefon"] {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    flex: 1;
+    background-color: #150d38;
+}
+
+.bottom-cta .cta-form input[type="tel"] {
+    background-color: #ffffff;
+}
+
+
+/* --- Media Queries (Responsiv dizayn) --- */
+
+/* Planshetlar uchun (768px dan kichik) */
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+    }
+
+    .cta-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-image-placeholder {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .cta-form {
+        flex-direction: column;
+    }
+}
+
+/* Mobil qurilmalar uchun (480px dan kichik) */
+@media (max-width: 480px) {
+    .service-card {
+        padding: 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 16px;
+    }
+}
+
+
+
+.form-container {
+       background-color: #fff;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px; 
+    margin: 0 auto; 
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input,
+textarea {
+    width: 100%;
+    padding: 10px 10px 10px 40px; /* Ikonka uchun joy qoldirish */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+textarea {
+    padding: 10px;
+    width: calc(100% - 20px);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff; /* Moviy rang */
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
